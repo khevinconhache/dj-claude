@@ -1,0 +1,35 @@
+{
+  "ejemplo": true,
+  "nombre": "Sam",
+  "pais": "CR",
+  "huso": -6,
+  "historial": "ejemplo/historial",
+  "cuenta": "ejemplo/cuenta",
+  "exportify": "ejemplo/exportify",
+  "propios": [
+    "iOS",
+    "OS X"
+  ],
+  "ajenos": {
+    "Android OS 12 API 31 (ejemplo)": "Teléfono prestado"
+  },
+  "compartidos": {
+    "cast_tv": "Televisor de la sala"
+  },
+  "bots": {},
+  "tomos": [
+    {"playlist": "Imán", "nombre": "Imán", "periodo": "2014", "desde": "2014-01", "hasta": "2014-12"},
+    {"playlist": "Trébol", "nombre": "Trébol", "periodo": "2015", "desde": "2015-01", "hasta": "2015-12"},
+    {"playlist": "Pasillo", "nombre": "Pasillo", "periodo": "2016", "desde": "2016-01", "hasta": "2016-12"},
+    {"playlist": "Candil", "nombre": "Candil", "periodo": "2017", "desde": "2017-01", "hasta": "2017-12"},
+    {"playlist": "Órbita", "nombre": "Órbita", "periodo": "2018", "desde": "2018-01", "hasta": "2018-12"},
+    {"playlist": "Brújula", "nombre": "Brújula", "periodo": "2019", "desde": "2019-01", "hasta": "2019-12"},
+    {"playlist": "Cometa", "nombre": "Cometa", "periodo": "2020", "desde": "2020-01", "hasta": "2020-12"},
+    {"playlist": "Marea", "nombre": "Marea", "periodo": "2021", "desde": "2021-01", "hasta": "2021-12"},
+    {"playlist": "Faro", "nombre": "Faro", "periodo": "2022", "desde": "2022-01", "hasta": "2022-12"},
+    {"playlist": "Pólvora", "nombre": "Pólvora", "periodo": "2023", "desde": "2023-01", "hasta": "2023-12"},
+    {"playlist": "Neblina", "nombre": "Neblina", "periodo": "2024", "desde": "2024-01", "hasta": "2024-12"},
+    {"playlist": "Azotea", "nombre": "Azotea", "periodo": "2025", "desde": "2025-01", "hasta": "2025-12"},
+    {"playlist": "Ventana", "nombre": "Ventana", "periodo": "2026", "desde": "2026-01", "hasta": "2026-12"}
+  ]
+}

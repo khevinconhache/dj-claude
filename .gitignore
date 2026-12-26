@@ -1,0 +1,13 @@
+config.json
+trabajo/
+ejemplo/historial/
+ejemplo/cuenta/
+ejemplo/exportify/
+setlists/
+evaluacion/registro/
+audio/*.jsonl
+audio/*.tsv
+audio/*.json
+*.log
+__pycache__/
+.DS_Store
